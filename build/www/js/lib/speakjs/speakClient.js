@@ -50,7 +50,7 @@
 			if (this.endTimeout) clearTimeout(this.endTimeout);
 		};
 
-		var PROFILE = 1;
+		var PROFILE = 0;
 		
 		function startSource(source) {
 			if (source.start) {
